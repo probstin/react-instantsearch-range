@@ -1,0 +1,42 @@
+{
+    "properties": {
+        "id": {
+            "type": "keyword"
+        },
+        "name": {
+            "type": "text"
+        },
+        "location": {
+            "type": "geo_point"
+        },
+        "bikes_count": {
+            "type": "integer"
+        },
+        "docks_count": {
+            "type": "integer"
+        },
+        "nbEmptyDocks": {
+            "type": "integer"
+        },
+        "install_date": {
+            "type": "date",
+            "format": "yyyy-MM-dd||strict_date_optional_time"
+        },
+        "installed": {
+            "type": "boolean"
+        },
+        "locked": {
+            "type": "boolean"
+        },
+        "removal_date": {
+            "type": "date",
+            "format": "yyyy-MM-dd||strict_date_optional_time"
+        },
+        "temporary": {
+            "type": "boolean"
+        },
+        "terminal_name": {
+            "type": "keyword"
+        }
+    }
+}
